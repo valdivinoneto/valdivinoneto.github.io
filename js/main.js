@@ -1074,10 +1074,9 @@ const topNav = document.getElementById('topnav');
     stageEl.style.pointerEvents = over ? 'none' : '';
   }, { capture:true, passive:true });
 }
-/* navegação: Work desce até a máquina; About volta ao topo; Contact ainda sem destino */
+/* navegação: Work desce até a máquina; About volta ao topo; Contact abre o LinkedIn */
 document.getElementById('nav-work').addEventListener('click', ev => { ev.preventDefault(); scrollTo({ top:document.documentElement.scrollHeight, behavior:reduceMotion ? 'auto' : 'smooth' }); });
 document.getElementById('nav-about').addEventListener('click', ev => { ev.preventDefault(); scrollTo({ top:0, behavior:reduceMotion ? 'auto' : 'smooth' }); });
-document.getElementById('nav-contact').addEventListener('click', ev => ev.preventDefault());
 addEventListener('keydown', ev => { if(ev.code === 'Space' && !game.modal && canDrop()){ ev.preventDefault(); runDrop(keyTarget || undefined); keyTarget = null; aim.on = false; } });
 /* teclado: Enter leva até a máquina e insere a moeda; ← e → levam o gancho de cápsula em cápsula */
 let keyPick = -1, keyTarget = null;   // cápsula escolhida pelas setas; o mouse ou o toque desfazem a escolha
