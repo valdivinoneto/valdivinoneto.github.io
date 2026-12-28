@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valdivino Neto · Product Designer</title>
+<meta name="description" content="Portfolio of Valdivino Neto, Product Designer: grab a capsule in a 3D claw machine to open a case study.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Valdivino Neto · Product Designer">
+<meta property="og:description" content="Portfolio of Valdivino Neto, Product Designer: grab a capsule in a 3D claw machine to open a case study.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e8622a'/%3E%3C/svg%3E">
+<meta name="claude:search" content="Portfólio de product designer em formato de máquina de pegar prêmios (claw machine) em 3D, sobre fundo cinza bem claro. A página abre com o nome em letras condensadas, a foto e uma frase de apresentação; ao rolar, sobe um gabinete grafite com moldura arredondada, uma vitrine funda com gancho clássico branco de pontas laranja e cinco cápsulas com os projetos, e por fim o botão e o moedeiro. Desenho inspirado em Dieter Rams, retrofuturista.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;500&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>(function(d){ if(matchMedia('(prefers-reduced-motion: reduce)').matches) return; d.classList.add('pre'); setTimeout(function(){ if(d.classList.contains('pre')){ d.classList.remove('pre'); d.classList.add('go'); } }, 6000); })(document.documentElement);</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="hero">
+  <h1><span class="sr">V. Neto</span><span aria-hidden="true" class="w"><i style="animation-delay:0.25s">V</i><i style="animation-delay:0.32s">.</i><i style="animation-delay:0.39s">N</i><i style="animation-delay:0.46s">E</i><i style="animation-delay:0.53s">T</i></span><span class="coin-spot" id="coin-spot" aria-hidden="true"></span></h1>
+  <p>15 years in the design field, last 7 as Product Designer <br>currently working at Mercado Bitcoin</p>
+</header>
+<nav id="topnav" aria-label="Main"><a href="#about" id="nav-about">About</a><a href="#work" id="nav-work">Work</a><a href="#contact" id="nav-contact">Contact</a></nav>
+<div id="stage" aria-label="Máquina de pegar prêmios em 3D com os projetos do portfólio"></div>
+<div id="vignette" aria-hidden="true"></div>
+<div id="track"></div>
+<section id="prizes" aria-label="Seus prêmios"><h2 id="prizes-h">your prizes</h2><ul id="prizes-l"></ul></section>
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <article class="card" tabindex="-1"><div class="sc">
+    <button class="x" type="button" aria-label="Close">×</button>
+    <div class="in">
+      <header><img id="m-img" alt=""><div><p class="meta" id="m-meta"></p><h3 id="m-title"></h3></div></header>
+      <div class="grid">
+        <div class="sum"><div id="m-sum"></div></div>
+        <dl id="m-facts"></dl>
+      </div>
+      <div class="cs" id="m-body" hidden></div>
+      <div class="shots" id="m-shots"></div>
+      <nav class="nav"><button type="button" id="m-prev">← Previous prize</button><button type="button" id="m-next">Next prize →</button></nav>
+    </div>
+  </div></article>
+</div>
+<div id="hint" aria-hidden="true">Move to aim · click to grab</div>
+<div id="tip" role="status" aria-live="polite"><i></i><span id="tip-t"></span><small id="tip-c"></small></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
